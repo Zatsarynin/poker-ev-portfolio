@@ -4,6 +4,22 @@
 
 Developed by [Dmytro Zatsatynin](https://github.com/Zatsarynin). This project started from scratch as a personal engineering effort to turn large collections of completed hands into structured, inspectable information. The portfolio highlights my software architecture and implementation; it is not an executable distribution.
 
+## Interface gallery
+
+**Performance dashboard** — cumulative results, all-in EV, showdown and non-showdown curves.
+
+![Cumulative results and expected-value graph](Screenshot_4.png)
+
+**Position analysis** — compare actual and adjusted results across tournament stages and table positions.
+
+![Position and tournament-stage EV matrix](Screenshot_3.png)
+
+| Tournament stages | Poker platforms |
+|---|---|
+| ![Stage breakdown](Screenshot_2.png) | ![Platform breakdown](Screenshot_1.png) |
+
+Actual screenshots from the local desktop application, showing owner-approved aggregate statistics from completed hands. They demonstrate the interface, not a certified calculation audit or a promise of playing performance. Individual hand records and player identifiers are excluded.
+
 ## Problem and approach
 
 Hand-history files from different poker platforms use different formats. Manual review makes it difficult to compare results across sessions, positions, stages and decision types. Poker EV combines ingestion, normalized local storage, calculation modules and visual analysis into one desktop workflow.
@@ -39,4 +55,4 @@ Related projects: [GTO Studio](https://github.com/Zatsarynin/gto-studio-portfoli
 
 ## Privacy and release scope
 
-This public repository is a technical showcase. No private player records, hand histories, account identifiers, database files, credentials, imported reference ranges, third-party packages, binaries, or source code are published here. The documented workflow is for offline review of completed hands and study, not real-time game assistance or automated wagering.
+This public repository is a technical showcase containing descriptive material and owner-approved aggregate interface captures. No individual hand records, account identifiers, database files, credentials, imported reference ranges, third-party packages, binaries, or source code are published here. The documented workflow is for offline review of completed hands and study, not real-time game assistance or automated wagering.
