@@ -2,7 +2,7 @@
 
 **Independent desktop application for retrospective poker hand-history analysis and statistical education.**
 
-Developed by [Dmytro Zatsatynin](https://github.com/zatsarynin-dot). This project started from scratch as a personal engineering effort to turn large collections of completed hands into structured, inspectable information. The portfolio highlights my software architecture and implementation; it is not an executable distribution.
+Developed by [Dmytro Zatsatynin](https://github.com/Zatsarynin). This project started from scratch as a personal engineering effort to turn large collections of completed hands into structured, inspectable information. The portfolio highlights my software architecture and implementation; it is not an executable distribution.
 
 ## Problem and approach
 
@@ -33,9 +33,9 @@ The project demonstrates end-to-end software development: turning unstructured d
 
 ## Collaboration
 
-I welcome collaboration with Python, data-engineering, desktop UI and probabilistic-modeling developers interested in offline analytics, reproducible evaluation and educational software. [Open an issue](https://github.com/zatsarynin-dot/poker-ev-portfolio/issues) to discuss a collaboration or visit my [GitHub profile](https://github.com/zatsarynin-dot).
+I welcome collaboration with Python, data-engineering, desktop UI and probabilistic-modeling developers interested in offline analytics, reproducible evaluation and educational software. [Open an issue](https://github.com/Zatsarynin/poker-ev-portfolio/issues) to discuss a collaboration or visit my [GitHub profile](https://github.com/Zatsarynin).
 
-Related projects: [GTO Studio](https://github.com/zatsarynin-dot/gto-studio-portfolio) · [Verifiable Learning AI](https://github.com/zatsarynin-dot/verifiable-learning-ai).
+Related projects: [GTO Studio](https://github.com/Zatsarynin/gto-studio-portfolio) · [Verifiable Learning AI](https://github.com/Zatsarynin/verifiable-learning-ai).
 
 ## Privacy and release scope
 
